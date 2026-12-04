@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@tibia.sh/tibiawiki-data':
-        specifier: 3.5.11
-        version: 3.5.11
+        specifier: 3.5.12
+        version: 3.5.12
       '@tibia.sh/tibiawiki-mcp':
         specifier: 0.22.0
         version: 0.22.0(hono@4.13.7)
@@ -619,8 +619,8 @@ packages:
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
 
-  '@tibia.sh/tibiawiki-data@3.5.11':
-    resolution: {integrity: sha512-AI0epVx5bRc8ncl25ct6qLDHffIPQL9K26/FjvREG5uFcWJcNme6q42+abu6P41kXXCU8eJ/rncbxRVL+sZbOQ==}
+  '@tibia.sh/tibiawiki-data@3.5.12':
+    resolution: {integrity: sha512-5hCnVghQK6LEeV0u4z7M77rDjUz5FKAcX8oAmd8ZE+UXgiv+9z1ttiMOcxev3Df/ugOeE493HbwsdBnybW0LIQ==}
 
   '@tibia.sh/tibiawiki-mcp@0.22.0':
     resolution: {integrity: sha512-vqKa8zq4P4+nCczljR5832SyYgWXY5qNeKeFn3qvFq/V6E8gzicm7kykPnGWlDMdkWiWomrM+PLuc1n3VKUGiA==}
@@ -1178,13 +1178,13 @@ snapshots:
 
   '@speed-highlight/core@1.2.24': {}
 
-  '@tibia.sh/tibiawiki-data@3.5.11': {}
+  '@tibia.sh/tibiawiki-data@3.5.12': {}
 
   '@tibia.sh/tibiawiki-mcp@0.22.0(hono@4.13.7)':
     dependencies:
       '@modelcontextprotocol/node': 2.0.0(@modelcontextprotocol/server@2.0.0)(hono@4.13.7)
       '@modelcontextprotocol/server': 2.0.0
-      '@tibia.sh/tibiawiki-data': 3.5.11
+      '@tibia.sh/tibiawiki-data': 3.5.12
       zod: 4.5.4
     transitivePeerDependencies:
       - hono
